@@ -1,0 +1,37 @@
+# Core FastAPI dependencies
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+
+# LangChain and RAG dependencies
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-core>=0.1.20
+
+# ML and Embeddings
+transformers>=4.40.0
+sentence-transformers>=2.7.0
+torch>=2.0.0
+accelerate>=0.30.0
+bitsandbytes>=0.43.0
+faiss-cpu>=1.8.0
+
+# Data processing and utilities
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+python-dotenv==1.0.0
+requests==2.31.0
+
+# Document processing
+pypdf>=3.17.0
+python-docx>=1.1.0
+unstructured>=0.12.0
+
+# UI and Testing
+streamlit>=1.28.0
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# Additional utilities
+numpy>=1.24.0
+pandas>=2.0.0
